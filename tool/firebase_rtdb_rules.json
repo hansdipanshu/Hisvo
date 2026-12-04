@@ -1,0 +1,28 @@
+{
+  "rules": {
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid == $uid",
+        ".write": "auth != null && auth.uid == $uid"
+      }
+    },
+    "companies": {
+      "$companyId": {
+        ".read": "auth != null && (root.child('users').child(auth.uid).child('companies').child($companyId).val() === true || (data.exists() && data.child('ownerUid').val() === auth.uid))",
+        ".write": "auth != null && ((!data.exists() && newData.child('ownerUid').val() === auth.uid) || data.child('ownerUid').val() === auth.uid || root.child('users').child(auth.uid).child('companies').child($companyId).val() === true)"
+      }
+    },
+    "usernames": {
+      "$userId": {
+        ".read": true,
+        ".write": "auth != null && newData.child('uid').val() === auth.uid"
+      }
+    },
+    "publicProfiles": {
+      "$uid": {
+        ".read": "auth != null",
+        ".write": "auth != null && auth.uid == $uid"
+      }
+    }
+  }
+}

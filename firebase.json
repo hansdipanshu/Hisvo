@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "source": "functions"
+  },
+  "database": {
+    "rules": "tool/firebase_rtdb_rules.json"
+  }
+}

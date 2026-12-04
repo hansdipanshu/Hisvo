@@ -1,0 +1,25 @@
+# Local SDK toolchain (not committed)
+.sdk/
+
+# Flutter
+.dart_tool/
+.packages
+build/
+.pub-cache/
+.pub/
+pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Platforms (generated)
+**/android/local.properties
+**/ios/Flutter/flutter_export_environment.sh
+
+# Secrets (future Firebase)
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+.env

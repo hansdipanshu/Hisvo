@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "980987536138",
+    "firebase_url": "https://hisvo-6241d-default-rtdb.firebaseio.com",
+    "project_id": "hisvo-6241d",
+    "storage_bucket": "hisvo-6241d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:980987536138:android:09c3bf6c70251cab81d0f3",
+        "android_client_info": {
+          "package_name": "com.hisvo.hisvo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRE9YrL__rRe86I3_c8cIVXsBUl3_lkrM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
